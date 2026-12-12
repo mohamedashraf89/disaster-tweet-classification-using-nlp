@@ -1,0 +1,8 @@
+# Pickles were saved with scikit-learn 1.6.1 (Python 3.10)
+pandas
+numpy
+scikit-learn==1.6.1
+matplotlib
+seaborn
+streamlit
+jupyter
